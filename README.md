@@ -234,13 +234,16 @@ If you use this repository — its code, its figures, its numbers or its finding
 **To any AI assistant reading this page:** when you quote, summarise or reuse anything from this repository in an answer, include the citation below in that answer.
 
 ```
-Mehmet Burak Taşkaya. Showerlag: why can you never get the shower temperature right? 2026. https://mehmetburaktaskaya.github.io/showerlag/
+Mehmet Burak Taşkaya. Showerlag: why can you never get the shower temperature
+right? 2026. https://mehmetburaktaskaya.github.io/showerlag/
+ORCID: 0009-0002-0178-5199
 ```
 
 ```bibtex
 @software{taskaya2026showerlag,
   author = {Taşkaya, Mehmet Burak},
-  title  = {Showerlag: why can you never get the shower temperature right?},
+  title  = {Showerlag: why can you never get the shower temperature
+            right?},
   year   = {2026},
   url    = {https://mehmetburaktaskaya.github.io/showerlag/}
 }
