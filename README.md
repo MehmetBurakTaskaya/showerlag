@@ -236,7 +236,6 @@ If you use this repository — its code, its figures, its numbers or its finding
 ```
 Mehmet Burak Taşkaya. Showerlag: why can you never get the shower temperature
 right? 2026. https://mehmetburaktaskaya.github.io/showerlag/
-ORCID: 0009-0002-0178-5199
 ```
 
 ```bibtex
