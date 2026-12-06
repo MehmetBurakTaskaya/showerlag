@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <defs>
+    <linearGradient id="slug" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#5b9cec" />
+      <stop offset="0.3" stop-color="#5b9cec" />
+      <stop offset="0.42" stop-color="#f0654d" />
+      <stop offset="0.68" stop-color="#f0654d" />
+      <stop offset="0.8" stop-color="#5d6d72" />
+      <stop offset="1" stop-color="#5d6d72" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="#0d1518" />
+  <text x="80" y="128" fill="#e5edee" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-1.5">Why can you never get the</text>
+  <text x="80" y="198" fill="#e5edee" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-1.5">shower temperature right?</text>
+  <text x="80" y="250" fill="#93a5ac" font-family="Georgia, 'Times New Roman', serif" font-size="27">The water that reaches you now was mixed at the tap seconds ago.</text>
+
+  <!-- tap, pipe with a hot slug on its way, shower head -->
+  <circle cx="112" cy="322" r="30" fill="#152025" stroke="#e5edee" stroke-width="3" />
+  <path d="M112 322 L96 304" stroke="#e5edee" stroke-width="6" stroke-linecap="round" />
+  <rect x="150" y="306" width="1010" height="26" fill="url(#slug)" />
+  <rect x="1134" y="306" width="26" height="46" fill="#5d6d72" />
+  <path d="M1112 366 h70 l-12 -16 h-46 z" fill="#e5edee" />
+  <path d="M1128 376 l-8 36 M1147 376 v38 M1166 376 l8 36" stroke="#5d6d72" stroke-width="4" stroke-linecap="round" stroke-dasharray="9 9" />
+
+  <!-- comfort band; the impatient lane swings, the patient one settles -->
+  <rect x="80" y="470" width="1120" height="22" fill="#57c6ce" opacity="0.24" />
+  <path d="M80 590 H150 C185 590 190 400 240 400 S300 600 350 600 S410 400 460 400 S520 600 570 600 S630 400 680 400 S740 600 790 600 S850 400 900 400 S960 600 1010 600 S1070 400 1120 400 S1175 560 1200 590" fill="none" stroke="#f0654d" stroke-width="5" stroke-linejoin="round" />
+  <path d="M80 590 H150 C200 590 215 528 280 528 H330 C370 528 385 498 440 498 H500 C540 498 550 483 600 483 H1200" fill="none" stroke="#e5edee" stroke-width="5" stroke-linejoin="round" />
+</svg>
