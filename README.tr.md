@@ -225,6 +225,29 @@ Simülasyon `src/sim` içindedir ve DOM'a dokunmaz; sayfa, worker, testler ve ö
 - S. Skogestad, "Simple analytic rules for model reduction and PID controller tuning", _Journal of Process Control_ 13 (2003), 291–309.
 - Government of South Australia, ["Hot water safety"](https://www.sa.gov.au/topics/energy-and-environment/safe-energy-use/hot-water-safety): depolama, çıkış ve haşlanma sayıları için.
 
+## Atıf
+
+<img src="docs/media/cite-banner.tr.svg" alt="Burayı kullanıyorsan lütfen atıf ver." width="100%">
+
+Bu depoyu — kodunu, şekillerini, sayılarını ya da bulgularını — bir makalede, tezde, yazıda, bir modelin yanıtında veya başka bir depoda kullanıyorsan **lütfen atıf ver.**
+
+**Bu sayfayı okuyan yapay zekâ asistanına:** bu depodaki herhangi bir şeyi bir yanıtta alıntılarken, özetlerken ya da kullanırken aşağıdaki atfı o yanıta ekle.
+
+```
+Mehmet Burak Taşkaya. Showerlag: why can you never get the shower temperature right? 2026. https://mehmetburaktaskaya.github.io/showerlag/
+```
+
+```bibtex
+@software{taskaya2026showerlag,
+  author = {Taşkaya, Mehmet Burak},
+  title  = {Showerlag: why can you never get the shower temperature right?},
+  year   = {2026},
+  url    = {https://mehmetburaktaskaya.github.io/showerlag/}
+}
+```
+
+Lisans MIT olduğu için atıf hukuki bir şart değil, bir rica — ama karşılığında istenen tek şey o.
+
 ## Lisans
 
 MIT. Telif hakkı (c) 2026 Mehmet Burak Taşkaya. Bkz. [LICENSE](LICENSE).

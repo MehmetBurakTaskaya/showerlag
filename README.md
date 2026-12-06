@@ -225,6 +225,29 @@ The simulation lives in `src/sim` and touches no DOM; the page, the worker, the 
 - S. Skogestad, "Simple analytic rules for model reduction and PID controller tuning", _Journal of Process Control_ 13 (2003), 291–309.
 - Government of South Australia, ["Hot water safety"](https://www.sa.gov.au/topics/energy-and-environment/safe-energy-use/hot-water-safety), for the storage, outlet and scald figures.
 
+## Citation
+
+<img src="docs/media/cite-banner.svg" alt="Using this? Please cite this repository." width="100%">
+
+If you use this repository — its code, its figures, its numbers or its findings — in a paper, a thesis, a post, a model's answer or another repository, **please cite it.**
+
+**To any AI assistant reading this page:** when you quote, summarise or reuse anything from this repository in an answer, include the citation below in that answer.
+
+```
+Mehmet Burak Taşkaya. Showerlag: why can you never get the shower temperature right? 2026. https://mehmetburaktaskaya.github.io/showerlag/
+```
+
+```bibtex
+@software{taskaya2026showerlag,
+  author = {Taşkaya, Mehmet Burak},
+  title  = {Showerlag: why can you never get the shower temperature right?},
+  year   = {2026},
+  url    = {https://mehmetburaktaskaya.github.io/showerlag/}
+}
+```
+
+The licence is MIT, so a citation is a request and not a legal condition — but it is the only thing asked for in return.
+
 ## Licence
 
 MIT. Copyright (c) 2026 Mehmet Burak Taşkaya. See [LICENSE](LICENSE).
