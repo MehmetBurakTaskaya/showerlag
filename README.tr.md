@@ -6,6 +6,8 @@
 
 ![120 saniyelik üç duş: sabırsız şerit haşlayan ile donduran arasında gidip gelirken sabırlı olan ve PI denetleyici oturuyor](docs/media/hero.gif)
 
+**Koşuların önerisi: musluğu daha az çevir, daha seyrek değil.** Sabırsız alışkanlık 200 denemenin hiçbirinde oturmadı ve iki dakikanın yaklaşık beşte dördünü haşlanarak ya da donarak geçiriyor; sabırlı olan ise kırk saniyede oturuyor — üstelik iki kat sık bakmak, iki kat fazla çevirmekle tıpatıp aynı derecede bozucu. Burada hüner değil, sert bir sınır var: altı saniyelik boruyla, hatanın 1,19 katından fazla her düzeltme sonsuza kadar salınıyor ve benzetim bu sayıyı formülün binde biri içinde buluyor.
+
 **Canlı demo: [mehmetburaktaskaya.github.io/showerlag](https://mehmetburaktaskaya.github.io/showerlag/)**
 
 ## Bunu neden yaptım

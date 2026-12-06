@@ -6,6 +6,8 @@
 
 ![Three showers over 120 seconds: the impatient lane swings between scalding and freezing while the patient one and the PI controller settle](docs/media/hero.gif)
 
+**What the runs say to do: turn the tap less, not less often.** The impatient habit never settled in 200 tries and spends about four fifths of two minutes scalding or freezing, while the patient one settles in forty seconds — and looking twice as often is exactly as destabilising as turning twice as far. There is a hard limit here, not a knack: with six seconds of pipe, any correction above 1.19 times the error oscillates forever, and the simulator finds that number to within a tenth of a percent of the formula.
+
 **Live demo: [mehmetburaktaskaya.github.io/showerlag](https://mehmetburaktaskaya.github.io/showerlag/)**
 
 ## Why I built this

@@ -65,6 +65,20 @@ function framesIn(name) {
   };
 }
 
+/** Grow the window so that the whole element is inside it: a clip outside the window is cut. */
+async function fitViewport(page, selector, width) {
+  const needed = await page.locator(selector).evaluate((node) => {
+    const box = node.getBoundingClientRect();
+    return Math.ceil(box.bottom + window.scrollY) + 48;
+  });
+  const { height } = page.viewportSize();
+  if (needed > height) {
+    await page.setViewportSize({ width, height: needed });
+    await page.evaluate(() => document.fonts.ready);
+  }
+  return needed;
+}
+
 /** A fixed clip rectangle: ffmpeg needs every frame to have the same size. */
 async function boxOf(locator) {
   const box = await locator.boundingBox();
@@ -170,6 +184,9 @@ try {
     if ((await seconds()) !== 0.5) throw new Error('The run did not restart from zero.');
 
     const frames = framesIn('hero');
+    // The three lanes are taller than the window, and a clip outside the window is cut off,
+    // so grow the window until the whole stack fits before the first frame.
+    await fitViewport(page, '#lanes', 760);
     const clip = await boxOf(page.locator('#lanes'));
     const shoot = () => page.screenshot({ path: frames.next(), clip });
     for (let i = 0; i < 3; i++) await shoot();
@@ -217,6 +234,7 @@ try {
     if ((await seconds()) !== 0.5) throw new Error('The run did not restart from zero.');
 
     const frames = framesIn('flush');
+    await fitViewport(page, '#lanes', 760);
     const clip = await boxOf(page.locator('#lanes'));
     const shoot = () => page.screenshot({ path: frames.next(), clip });
     let flushed = false;
